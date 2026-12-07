@@ -75,56 +75,10 @@ status    : Learning · Building
 
 ---
 
-## `03 / PROJECTS`
-
-### 🌾 Deep Learning-Based Rice Leaf Disease Detection
-
-<img src="https://img.shields.io/badge/DOMAIN-Computer%20Vision-0D9488?style=flat-square"/>
-<img src="https://img.shields.io/badge/APPROACH-Ensemble%20Deep%20Learning-256D85?style=flat-square"/>
-<img src="https://img.shields.io/badge/TYPE-Academic%20Research-475569?style=flat-square"/>
-
-An academic research project that automatically identifies rice leaf diseases from images using an **ensemble of Convolutional Neural Networks**, and brings the trained models into a usable application.
-
-```mermaid
-flowchart LR
-    A["📱 Mobile app"] --> B["⚡ FastAPI on Hugging Face"]
-    B --> C["🧠 Ensemble of 8 CNNs"]
-    C --> D["🔬 Disease class"]
-    D --> E["💡 AI disease info (Groq API)"]
-```
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🔬 Research highlights**
-
-- Ensemble approach with **eight CNN models**
-- **DenseNet121, ResNet50, EfficientNetB0, Xception, VGG16**
-- **70 : 15 : 15** train / validation / test split
-- Disease classification including **Leaf Smut**
-- Inference integrated into an application workflow
-
-</td>
-<td width="50%" valign="top">
-
-| Area | Tools / Approach |
-|---|---|
-| Language | Python |
-| Deep Learning | TensorFlow, Keras |
-| Methods | CNN, Transfer Learning, Ensemble |
-| Deployment | Hugging Face, FastAPI |
-| Application | Mobile app integration |
-| AI Integration | Groq API |
-
-</td>
-</tr>
-</table>
-
-<br/>
 
 
-## `04 / CURRENT FOCUS`
+
+## `03/ CURRENT FOCUS`
 
 <div align="center">
 
@@ -144,33 +98,43 @@ flowchart LR
 
 ---
 
-## `05 / GITHUB ANALYTICS`
+
+
+## `04 / GITHUB ANALYTICS`
 
 <div align="center">
 
-<img src="./assets/languages.svg" width="49%" alt="Most used languages"/>
-<img src="./assets/overview.svg" width="49%" alt="GitHub overview"/>
 
-<sub>Generated from my real repositories and refreshed automatically every 12 hours.</sub>
+<!-- GitHub Streak -->
+
+<img width="90%" src="https://streak-stats.demolab.com?user=abdullah6163&hide_border=true&background=071A2B&stroke=123B5D&ring=35D6C5&fire=19C6B4&currStreakLabel=35D6C5&sideLabels=D6E4F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8FA9BA" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<details>
-<summary><b>📈 Show streak & contribution graph</b></summary>
+</div>
+
+
+
+## `05 / PROFILE OVERVIEW`
+
+<div align="center">
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdullah6163&theme=github_dark" alt="Repositories per Language"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abdullah6163&theme=github_dark" alt="Most Commit Language"/>
 
 <br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=abdullah6163&hide_border=true&background=071A2B&stroke=123B5D&ring=35D6C5&fire=19C6B4&currStreakLabel=35D6C5&sideLabels=D6E4F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8FA9BA" alt="GitHub streak"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdullah6163&theme=github_dark" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abdullah6163&theme=github_dark&utcOffset=6" alt="Productive Time"/>
 
-<br/><br/>
+<br/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=abdullah6163&bg_color=071A2B&color=D6E4F0&line=19C6B4&point=35D6C5&area=true&hide_border=true&radius=8" alt="Contribution graph"/>
-
-</details>
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abdullah6163&theme=github_dark" alt="Profile Details"/>
 
 </div>
 
 ---
+
 
 ## `06 / CONNECT`
 
